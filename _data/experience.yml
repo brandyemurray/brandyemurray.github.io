@@ -1,9 +1,9 @@
 # Most recent first, matching the resume. Full detail lives in the resume PDF.
-- years: "2026 – now"
+- years: "2026"
   role: Architect
   org: evolv Consulting
   summary: >-
-    Lead architect for a Snowflake credit bureau data platform for SoFi, covering
+    Lead architect for a Snowflake credit bureau data platform for a lending client, covering
     about 220M consumers a month with privacy-by-design identity and governed data
     products. Co-led an AI prior-authorization readiness agent built on Snowflake
     Cortex, with retrieval over reviewed policy and every answer validated.

@@ -7,4 +7,4 @@
 - group: Engineering
   items: Python, SQL, Streamlit, FastAPI, React, Git, CI/CD, automated testing
 - group: Analytics
-  items: Power BI, DAX, Tableau, dimensional modeling, machine learning, causal impact analysis
+  items: Machine learning lifecycle (Model Registry, drift and calibration monitoring), Power BI, DAX, Tableau, dimensional modeling, causal impact analysis
